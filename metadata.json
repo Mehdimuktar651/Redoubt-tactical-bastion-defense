@@ -1,0 +1,8 @@
+{
+  "name": "Redoubt — Tactical Bastion Defense",
+  "description": "A 2D tactical tower and bastion defense game with multi-sector maps, four upgradeable turret classes, active tactical abilities, and synthesized audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
